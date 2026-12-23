@@ -1,11 +1,8 @@
 # Final Pool of Implemented Tasks
 
-This directory contains all tasks marked **implemented** in the Notion `Task Tracker` page
-(Task Status Table). Each task lives in its own folder `tasks/finalpool/<task-name>/`.
+This directory contains all tasks marked **implemented** in the Notion `Task Tracker` page (Task Status Table). Each task lives in its own folder `tasks/finalpool/<task-name>/`.
 
-The canonical task source trees remain on each developer branch under
-`tasks/<developer-folder>/<task-name>/`. The `docs/task.md` file below is the task
-description from the source branch.
+The canonical source trees remain on each developer branch under `tasks/<developer-folder>/<task-name>/`.
 
 Total implemented tasks: **79** (54 previously tracked + 25 newly verified).
 
@@ -26,8 +23,6 @@ Total implemented tasks: **79** (54 previously tracked + 25 newly verified).
 - **yuzhen-dev** (`yuzhen-dev`, `tasks/yuzhen`): alert-system, data-validator, form-builder, invoice-generator, payment-processor, permission-manager
 - **zhaochen** (`zhaochen`, `tasks/zhaochen`): load-balancer, template-engine, certificate-manager, storage-manager
 
-## Tasks still implementing (excluded from final pool)
+## Tasks still implementing (excluded)
 
-currency-converter (junxian_dev), insights-engine (lv), audit-logger (yuzhen-dev),
-resource-monitor (yuzhen-dev), plus the previously tracked implementing tasks
-(inventory-tracker, lead-tracker, location-tracker, weekly-expense-tracker, etc.).
+currency-converter (junxian_dev), insights-engine (lv), audit-logger (yuzhen-dev), resource-monitor (yuzhen-dev), and the previously tracked implementing tasks (inventory-tracker, lead-tracker, location-tracker, weekly-expense-tracker, product-comparator, review-aggregator, shopping-cart, wishlist-manager, comment-moderator, seo-optimizer, audio-converter, photo-editor, thumbnail-creator, monthly-sales-analysis, barcode-scanner, url-shortener, weather-service, contact-scorer, recommendation-engine, pdf-processor, report-generator, document-parser, performance-monitor, workflow-automation, code-reviewer, migration-script, test-generator, batch-processor, queue-manager, session-handler, api-tester, markdown-converter, proxy-server).
